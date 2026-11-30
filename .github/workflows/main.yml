@@ -12,5 +12,3 @@ jobs:
         env:
           APP_ENV: "prod"
         run: echo "app connecting to $APP_ENV"
-
-
